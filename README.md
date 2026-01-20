@@ -55,7 +55,7 @@ Maintained by vibes.
 ---
 
 ## 📫 Around the internet
-- Instagram: https://instagram.com/himshim.code
+- Instagram: https://instagram.com/himshim.codes
 
 ---
 
